@@ -1,5 +1,3 @@
-# Logging
-
 Events from SAP Privileges are gathered alongside each PrivilegesDemoter decision made by the user and logged in `/var/log/privileges.log`
 
 Events from SAP Privileges will look like this </br>
