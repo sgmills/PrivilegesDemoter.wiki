@@ -1,5 +1,3 @@
-# Script Options
-
 The `PrivilegesDemoter.sh` script has several options.
 
 **Note: PrivilegesDemoter.sh must be run as `sudo` or `root`**
