@@ -1,8 +1,6 @@
-# Jamf Pro Guide
-
 This guide shows an example of how to deploy and configure PrivilegesDemoter using Jamf Pro. 
 
-This guide is shows only one common configuration: PrivilegesDemoter with SAP Privileges and IBM Notifier.
+This guide shows only one common configuration: PrivilegesDemoter with SAP Privileges and IBM Notifier.
 
 Do not follow this guide exactly, instead, use it as a starting point to consider which settings are right for your environment. 
 
@@ -12,8 +10,7 @@ Create a policy to install the PrivilegesDemoter package that best fits your env
 
 In this example I have configured Jamf Pro to install the package that contains PrivilegesDemoter, SAP Privileges, and IBM Notifier. Additionally, I have configured the policy to add SAP Privileges to the Dock and update inventory. 
 
-[insert image here]
-
+<img width="822" alt="policy" src="https://user-images.githubusercontent.com/1520833/234374140-b1ecf60b-f632-4030-b6b4-25bd052e7cc9.png">
 
 ## Configuration with JSON Schema
 
@@ -28,9 +25,8 @@ In this example I have configured Jamf Pro to install the package that contains 
 5. Click `Add Schema`, then upload or copy and paste the [JSON Schema]() into the custom schema text box. Click Save.
 
 6. Configure the settings as needed.
-
-    [insert image here]
  
+    <img width="1194" alt="jsonschema" src="https://user-images.githubusercontent.com/1520833/234374257-fd86dbed-e19d-428c-8c94-0f4c3536e3bd.png">
 
 ## Extension Attribute
 
@@ -55,10 +51,9 @@ exit 0
 
 ## (Optional) Smart Computer Group
 
-Create a Smart Computer Group to detect if PrivilegesDemoter is installed.
+Create a Smart Computer Group to detect if PrivilegesDemoter is installed and running. Use the extension attribute created above.
 
-[insert image here]
-
+<img width="1018" alt="smartgroup" src="https://user-images.githubusercontent.com/1520833/234374417-5e933b31-ef9e-4e28-b6ab-4acee991883f.png">
 
 ## (Optional) Use a Jamf Pro Policy to Trigger Notifications
 
@@ -68,7 +63,7 @@ If configured this way, the Jamf Pro policy logs will capture all elevation and 
 
 1. Upload the [Demote Admin Privileges.sh](https://github.com/sgmills/PrivilegesDemoter/blob/main/Demote%20Admin%20Privileges.sh) script to Jamf Pro.
 
-2. Create a Jamf Pro policy to run `Demote Admin Privileges.sh` with a custom trigger of `privilegesDemote`, set it to `ongoing` and scope it to the appropriate devices. Optionally make it available offline. 
+2. Create a Jamf Pro policy to run `Demote Admin Privileges.sh` with a custom trigger of `privilegesDemote`, set it to `ongoing` and scope it to the appropriate devices. Optionally make it available offline (offline policies will be removed in a future version of Jamf Pro). 
     
     <img width="679" alt="Screen Shot 2021-11-22 at 11 07 31 AM" src="https://user-images.githubusercontent.com/1520833/142895481-f186ac1d-0560-49a8-943d-48bf7d543d5b.png">
     
