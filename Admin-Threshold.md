@@ -1,5 +1,3 @@
-# Admin Threshold
-
 The default threshold for when a reminder popup appears is 15 minutes. If you would like to set a different threshold, you may do so with a configuration profile.
 
 In versions 2.1 and later, the threshold may be calculated based on the `DockToggleTimeout` key set in the SAP Privileges preference domain `corp.sap.privileges`
@@ -27,7 +25,7 @@ This preference is meant to control the elapsed time before automatically demoti
 
 When using this key, if the user selects toggle privileges from the SAP Privileges menu, they will be demoted by the SAP Privileges application prior to seeing any notifications from PrivilegesDemoter. If they do not use the toggle privileges function, PrivilegesDemoter will provide a reminder notification.
 
-You may find an example .mobileconfig in the Configuration Profiles folder [here](https://github.com/sgmills/PrivilegesDemoter/blob/main/Example_DockToggleTimeout.mobileconfig).
+You may find an example .mobileconfig in the Configuration Profiles folder [here](https://github.com/sgmills/PrivilegesDemoter/blob/develop/Configuration%20Profiles/Example_DockToggleTimeout.mobileconfig).
 
 ## Precedence
 
