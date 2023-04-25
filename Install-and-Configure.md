@@ -33,7 +33,7 @@ Key: `RuleValue` <br/>
 Value: `blog.mostlymac` <br/>
 Available for: `macOS 13 and later`
 
-An example configuration profile is available in the Configuration Profiles folder [here](https://github.com/sgmills/PrivilegesDemoter/tree/develop/Configuration%20Profiles)
+An example configuration profile is available in the Configuration Profiles folder [here](https://github.com/sgmills/PrivilegesDemoter/blob/develop/Configuration%20Profiles/Example_BackgroundServiceManagement.mobileconfig)
 
 ## Configuration
 
