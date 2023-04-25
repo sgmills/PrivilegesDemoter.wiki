@@ -1,5 +1,3 @@
-# Install and Configure
-
 **Note: The PrivilegesDemoter script has only been tested on macOS 10.15 Catalina and newer.**
 
 ## Selecting an Install Package
@@ -35,16 +33,16 @@ Key: `RuleValue` <br/>
 Value: `blog.mostlymac` <br/>
 Available for: `macOS 13 and later`
 
-An example configuration profile is available [here]()
+An example configuration profile is available in the Configuration Profiles folder [here](https://github.com/sgmills/PrivilegesDemoter/tree/develop/Configuration%20Profiles)
 
 ## Configuration
 
-* See the [Preferences]() page for configuration information.
+* See the [[Preferences|Preferences]] page for configuration information.
 
-* See the [Admin Threshold]() page for more information about how the reminder threshold is calculated.
+* See the [[Admin Threshold|Admin Threshold]] page for more information about how the reminder threshold is calculated.
 
-* See the [Demote on Login]() page for information about how to demote users each time they log in.
+* See the [[Demote on Login|Demote on Login]] page for information about how to demote users each time they log in.
 
-* See the [Jamf Pro Guide]() page for information about how to deploy and configure PrivilegesDemoter with Jamf Pro.
+* See the [[Jamf Pro Guide|Jamf Pro Guide]] page for information about how to deploy and configure PrivilegesDemoter with Jamf Pro.
 
-* See the [Standalone Mode]() page for information about using PrivilegesDemoter without SAP Privileges.
+* See the [[Standalone Mode|Standalone Mode]] page for information about using PrivilegesDemoter without SAP Privileges.
