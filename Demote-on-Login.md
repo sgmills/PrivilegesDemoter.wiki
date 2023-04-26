@@ -18,7 +18,7 @@ Scope the policy to the appropriate devices.
 
 ## Outset Script
 
-Alternatively, [Outset](https://github.com/chilcote/outset) may be used to run `/usr/local/mostlymac/PrivilegesDemoter.sh --demote-silent` as a `login-privileged` script.
+Alternatively, [Outset](https://github.com/macadmins/outset) may be used to run `/usr/local/mostlymac/PrivilegesDemoter.sh --demote-silent` as a `login-privileged` script.
 
 ## LaunchAgent
 
