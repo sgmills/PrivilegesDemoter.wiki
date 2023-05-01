@@ -78,7 +78,7 @@ Path to the IBM Notifier application. Only required if you have deployed IBM Not
 
 #### `ibmNotifierBinary` - Type: `String`, Default Value: `IBM Notifier`, Required: `No`
 
-Name of the IBM Notifier binary. Only required if you have re-branded IBM Notifier with a different binary name.
+Name of the IBM Notifier binary. Only required if you have [re-branded IBM Notifier](https://github.com/IBM/mac-ibm-notifications/wiki/Rebranding-the-application) with a different binary name.
 
 ---
 
@@ -111,7 +111,7 @@ Either a URL for `link` type or text for `infopopup` type, as defined by the `he
 
 ### `jamfProSettings` - Type: `Hash`, Default Value: `{}`
 
-Settings for triggering the reminder from Jamf Pro.
+Settings for triggering the reminder from Jamf Pro. More information in the Jamf Pro Guide [here](https://github.com/sgmills/PrivilegesDemoter/wiki/Jamf-Pro-Guide#optional-use-a-jamf-pro-policy-to-trigger-notifications)
 
 ---
 
@@ -153,10 +153,10 @@ Note: `_mbsetupuser` and `root` users are always excluded from demotion.
 
 #### `reminderThreshold` - Type: `Integer`, Default Value: `15`, Required: `No`
 
-The threshold, in minutes, before users are offered the option to demote.
+The threshold, in minutes, before users are offered the option to demote. More information [[here|Admin Threshold]]
 
 ---
 
 #### `standaloneMode` - Type: `Boolean`, Default Value: `False`, Required: `No`
 
-When set to `true` PrivilegesDemoter will not attempt to use SAP Privileges for demotion. Using in standalone mode requires an MDM policy to elevate the user.
+When set to `true` PrivilegesDemoter will not attempt to use SAP Privileges for demotion. Using in [[standalone mode|Standalone Mode]] requires an MDM policy to elevate the user.
