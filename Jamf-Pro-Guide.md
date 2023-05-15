@@ -22,7 +22,7 @@ In this example I have configured Jamf Pro to install the package that contains 
 
 4. Enter `blog.mostlymac.privilegesdemoter` into the Preference Domain field.
 
-5. Click `Add Schema`, then upload or copy and paste the [JSON Schema]() into the custom schema text box. Click Save.
+5. Click `Add Schema`, then upload or copy and paste the [JSON Schema](https://github.com/sgmills/PrivilegesDemoter/blob/main/JSON%20Schema%20-%20PrivilegesDemoter-3.0.json) into the custom schema text box. Click Save.
 
 6. Configure the settings as needed.
  

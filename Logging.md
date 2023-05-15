@@ -13,4 +13,4 @@ If using a Jamf Pro policy to demote users, logs will also be captured in the Ja
 Note: SAP Privileges logs from the last 5 minutes are captured each time the PrivilegesDemoter script runs using the following command: <br/>
 `log show --style compact --predicate 'process == "corp.sap.privileges.helper"' --last 5m | grep "SAPCorp"`
 
-If the PrivilegesDemoter script does not run, the SAP Privileges logs will not be collected.
+If the PrivilegesDemoter script does not run, the SAP Privileges logs will not be collected. Additionally, it is possible that logs from SAP Privileges and PrivilegesDemoter can be listed out of chronological order depending on usage and timing of events.

@@ -2,9 +2,9 @@ Preferences are set in the `blog.mostlymac.privilegesdemoter` domain.
 
 **All preferences are only available in v3.0 and later**
 
-### It is recommended to use the [JSON Schema](https://github.com/sgmills/PrivilegesDemoter/blob/develop/JSON%20Schema%20-%20PrivilegesDemoter-3.0.json) if you are deploying with Jamf Pro.
+### It is recommended to use the [JSON Schema](https://github.com/sgmills/PrivilegesDemoter/blob/main/JSON%20Schema%20-%20PrivilegesDemoter-3.0.json) if you are deploying with Jamf Pro.
 
-### There is an example profile showing all of the following keys located [here](https://github.com/sgmills/PrivilegesDemoter/blob/develop/Configuration%20Profiles/Example_PrivilegesDemoter3.mobileconfig)
+### There is an example profile showing all of the following keys located [here](https://github.com/sgmills/PrivilegesDemoter/blob/main/Configuration%20Profiles/Example_PrivilegesDemoter3.mobileconfig)
 
 - [`notificationAgent`](#notificationagent---type-hash-default-value-)
     + [`ibmNotifier`](#ibmnotifier---type-boolean-default-value-false-required-no)
@@ -49,6 +49,12 @@ When set to `true` IBM Notifier will be used as the notification agent.
 #### `swiftDialog` - Type: `Boolean`, Default Value: `False`, Required: `No`
 
 When set to `true` Swift Dialog will be used as the notification agent.
+
+---
+
+#### `jamfHellper` - Type: `Boolean`, Default Value: `False`, Required: `No`
+
+When set to `true` Jamf Helper will be used as the notification agent.
 
 ---
 

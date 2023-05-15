@@ -1,6 +1,3 @@
-# IMPORTANT:
-## This wiki is a work-in-progress for PrivilegesDemoter v3. Version 3 is currently in pre-release. Please see the [README](https://github.com/sgmills/PrivilegesDemoter/blob/main/README.md) for information on the current version 2.1 release
-
 # PrivilegesDemoter.sh
 
 by Sam Mills ([mostlymac.blog](https://mostlymac.blog/))

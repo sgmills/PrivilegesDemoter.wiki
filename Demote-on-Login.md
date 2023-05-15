@@ -26,7 +26,7 @@ It is also possible to simply call the PrivilegesCLI with the `--remove` option 
 
 **Note that this method comes with a few caveats:**
 
-* This method cannot be used with PrivilegesDemoter in standalone mode. It utilizes the PrivilegesCLI so it _only_ works with Privileges installed.
+* This method cannot be used with PrivilegesDemoter in standalone mode. It utilizes the PrivilegesCLI so it _only_ works with SAP Privileges installed.
 * This method does not have any logic built in. It does not respect the excluded admins key (or any keys) set in the PrivilegesDemoter domain.
 
 A package to install this LaunchAgent is available on the [releases page](https://github.com/sgmills/PrivilegesDemoter/releases). Here are the contents of the plist in that package:
