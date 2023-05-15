@@ -13,11 +13,11 @@ Use this matrix to select the package that is most appropriate for your environm
 
 * If you are already managing the deployment of SAP Privileges and one of the available notification agents, you should deploy the plain PrivilegesDemoter package and continue managing application dependancies separately.
 
-* If you are already managing the deployment of SAP Privileges, but _not_ any of the available notification agents, you should deploy the standalone package that matches your intended notification agent (IBM Notifier is recommended).
+* If you are already managing the deployment of SAP Privileges, but _not_ any of the available notification agents, you should deploy the standalone package that matches your intended notification agent.
 
 * If you are already managing the deployment of a notification agent, but _not_ SAP Privileges, you should deploy the PrivilgesDemoter package that includes SAP Privileges.
 
-* If you are currently managing the deployment of neither SAP Privileges, nor a notification agent, you should deploy the PrivilegesDemoter package that includes both SAP Privileges and your preferred notification agent (IBM Notifier is recommended).
+* If you are currently managing the deployment of neither SAP Privileges, nor a notification agent, you should deploy the PrivilegesDemoter package that includes both SAP Privileges and your preferred notification agent.
 
 ## Background Service Management
 
